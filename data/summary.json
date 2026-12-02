@@ -4,7 +4,7 @@
   "provisional": false,
   "weekly_as_of": "2026-11-27",
   "period_start": "2026-05-01",
-  "updated_at": "2026-12-01 19:02 JST",
+  "updated_at": "2026-12-03 01:54 JST",
   "frequency": "週次終値ベース",
   "unit": "jpy",
   "initial_capital": 1000000,
@@ -40,14 +40,14 @@
       "title": "セクター配分（月次制約）",
       "status": "info",
       "chip": null,
-      "detail_html": "優先 <code>XLE</code> <code>XLV</code> <code>XLP</code>　／　回避 <code>XLC</code> <code>XLI</code> <code>XLK</code>。保有上限 <code>5</code> 枠、conviction 閾値 <code>なし</code>。"
+      "detail_html": "優先 <code>XLP</code> <code>XLV</code> <code>XLY</code>　／　回避 <code>XLK</code> <code>XLE</code> <code>XLI</code>。保有上限 <code>5</code> 枠、conviction 閾値 <code>なし</code>。"
     },
     {
       "id": "L3",
       "title": "マーケットレジーム",
       "status": "warn",
       "chip": "BEAR",
-      "detail_html": "今週の適用レジームは <code>BEAR</code>。SPY regime_percentile_20d=15 triggers BEAR (&lt;=20). ret_63d≈0 and vs_sma50=-1.44% confirm weak momentum. QQQ also at percentile=4, broad market deterioration evident."
+      "detail_html": "今週の適用レジームは <code>BEAR</code>。SPY regime_percentile_20d=12 (&lt;=20), ret_63d=-4.21% (&lt;-0%), vs_sma50=-3.13%; multiple BEAR triggers confirmed."
     },
     {
       "id": "L4",
