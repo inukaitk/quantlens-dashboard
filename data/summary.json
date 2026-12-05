@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-11-27",
-  "price_date": "2026-11-25",
+  "as_of": "2026-12-04",
+  "price_date": "2026-12-03",
   "provisional": false,
-  "weekly_as_of": "2026-11-27",
+  "weekly_as_of": "2026-12-04",
   "period_start": "2026-05-01",
-  "updated_at": "2026-12-05 11:58 JST",
+  "updated_at": "2026-12-05 13:13 JST",
   "frequency": "週次終値ベース",
   "unit": "jpy",
   "initial_capital": 1000000,
   "position_size": 200000,
   "equity": 994213,
   "total_return_pct": -0.58,
-  "benchmark_return_pct": 0.39,
+  "benchmark_return_pct": 3.54,
   "max_drawdown_pct": -21.9,
   "max_dd_from": "2026-06-25",
   "max_dd_to": "2026-11-19",
@@ -26,14 +26,14 @@
   "positions": 0,
   "max_positions": 5,
   "regime": "BEAR",
-  "entry_frozen": true,
+  "entry_frozen": false,
   "layers": [
     {
       "id": "L1",
       "title": "機械スクリーニング",
       "status": "ok",
       "chip": "稼働",
-      "detail_html": "対象 <code>502</code> 銘柄をスコアリング。スコア <code>10/10</code> は <code>2</code> 銘柄。"
+      "detail_html": "対象 <code>502</code> 銘柄をスコアリング。スコア <code>10/10</code> は <code>3</code> 銘柄。"
     },
     {
       "id": "L2",
@@ -52,9 +52,9 @@
     {
       "id": "L4",
       "title": "リスク制御",
-      "status": "warn",
-      "chip": "エントリー凍結",
-      "detail_html": "直近2週で損切り <code>0</code> 件を検知。新規エントリーを停止中（解除予定 <code>2026-W49</code>）。保有中ポジションの決済ルールは通常どおり稼働。"
+      "status": "ok",
+      "chip": "稼働",
+      "detail_html": "直近2週の損切りは <code>0</code> 件（発動閾値 <code>2</code> 件）。新規エントリーは通常どおり可能。"
     }
   ]
 }
