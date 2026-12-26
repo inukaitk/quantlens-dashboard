@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-18",
-  "price_date": "2026-12-17",
+  "as_of": "2026-12-25",
+  "price_date": "2026-12-24",
   "provisional": false,
-  "weekly_as_of": "2026-12-18",
+  "weekly_as_of": "2026-12-25",
   "period_start": "2026-05-01",
-  "updated_at": "2026-12-26 10:27 JST",
+  "updated_at": "2026-12-26 11:53 JST",
   "frequency": "週次終値ベース",
   "unit": "jpy",
   "initial_capital": 1000000,
   "position_size": 200000,
   "equity": 994213,
   "total_return_pct": -0.58,
-  "benchmark_return_pct": 0.74,
+  "benchmark_return_pct": 4.03,
   "max_drawdown_pct": -21.9,
   "max_dd_from": "2026-06-25",
   "max_dd_to": "2026-11-19",
@@ -23,9 +23,9 @@
   "total_pl": -5787,
   "realized_pl": 14757,
   "unrealized_pl": 0,
-  "positions": 0,
+  "positions": 2,
   "max_positions": 5,
-  "regime": "NEUTRAL",
+  "regime": "BULL",
   "entry_frozen": false,
   "layers": [
     {
@@ -33,7 +33,7 @@
       "title": "機械スクリーニング",
       "status": "ok",
       "chip": "稼働",
-      "detail_html": "対象 <code>502</code> 銘柄をスコアリング。スコア <code>10/10</code> は <code>3</code> 銘柄。"
+      "detail_html": "対象 <code>496</code> 銘柄をスコアリング。スコア <code>10/10</code> は <code>3</code> 銘柄。"
     },
     {
       "id": "L2",
@@ -45,9 +45,9 @@
     {
       "id": "L3",
       "title": "マーケットレジーム",
-      "status": "info",
-      "chip": "NEUTRAL",
-      "detail_html": "今週の適用レジームは <code>NEUTRAL</code>（月次判定は <code>BEAR</code>）。SPY regime_percentile_20d=12 (&lt;=20), ret_63d=-4.21% (&lt;-0%), vs_sma50=-3.13%; multiple BEAR triggers confirmed."
+      "status": "ok",
+      "chip": "BULL",
+      "detail_html": "今週の適用レジームは <code>BULL</code>（月次判定は <code>BEAR</code>）。SPY regime_percentile_20d=12 (&lt;=20), ret_63d=-4.21% (&lt;-0%), vs_sma50=-3.13%; multiple BEAR triggers confirmed."
     },
     {
       "id": "L4",

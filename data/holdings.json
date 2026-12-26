@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "ticker": "CCL",
+    "name": "Carnival",
+    "phase": 1,
+    "entry_date": "2026-12-25",
+    "holding_days": 0,
+    "entry_price": 30.51,
+    "current_price": 30.51,
+    "chg_1d": null,
+    "pl_pct": 0.0,
+    "pl_amount": 0,
+    "score": 9,
+    "ret_20d": 9.0
+  },
+  {
+    "ticker": "DIS",
+    "name": "Walt Disney",
+    "phase": 1,
+    "entry_date": "2026-12-25",
+    "holding_days": 0,
+    "entry_price": 136.27,
+    "current_price": 136.27,
+    "chg_1d": null,
+    "pl_pct": 0.0,
+    "pl_amount": 0,
+    "score": 9,
+    "ret_20d": 8.5
+  }
+]
