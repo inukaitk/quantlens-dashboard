@@ -7,9 +7,9 @@
     "exit_date": null,
     "holding_days": 0,
     "entry_price": 30.51,
-    "exit_price": 30.51,
-    "pl_pct": 0.0,
-    "pl_amount": 0,
+    "exit_price": 29.92,
+    "pl_pct": -1.9,
+    "pl_amount": -3868,
     "reason": "保有中"
   },
   {
@@ -20,9 +20,9 @@
     "exit_date": null,
     "holding_days": 0,
     "entry_price": 136.27,
-    "exit_price": 136.27,
-    "pl_pct": 0.0,
-    "pl_amount": 0,
+    "exit_price": 135.3,
+    "pl_pct": -0.7,
+    "pl_amount": -1424,
     "reason": "保有中"
   },
   {
@@ -292,10 +292,10 @@
     "entry_date": "2026-05-01",
     "exit_date": "2026-06-05",
     "holding_days": 35,
-    "entry_price": 506.34,
+    "entry_price": 527.58,
     "exit_price": 535.63,
-    "pl_pct": 5.8,
-    "pl_amount": 11569,
+    "pl_pct": 1.5,
+    "pl_amount": 3052,
     "reason": "シナリオ崩れ（相対強度の悪化）"
   },
   {
@@ -305,10 +305,10 @@
     "entry_date": "2026-05-01",
     "exit_date": "2026-06-05",
     "holding_days": 35,
-    "entry_price": 1794.04,
+    "entry_price": 1840.25,
     "exit_price": 1914.65,
-    "pl_pct": 6.7,
-    "pl_amount": 13446,
+    "pl_pct": 4.0,
+    "pl_amount": 8086,
     "reason": "シナリオ崩れ（未確認・予防的決済）"
   }
 ]
