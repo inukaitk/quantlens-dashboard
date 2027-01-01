@@ -7,9 +7,9 @@
     "exit_date": null,
     "holding_days": 0,
     "entry_price": 30.51,
-    "exit_price": 29.85,
-    "pl_pct": -2.2,
-    "pl_amount": -4326,
+    "exit_price": 30.23,
+    "pl_pct": -0.9,
+    "pl_amount": -1835,
     "reason": "保有中"
   },
   {
@@ -20,9 +20,9 @@
     "exit_date": null,
     "holding_days": 0,
     "entry_price": 136.27,
-    "exit_price": 135.5,
-    "pl_pct": -0.6,
-    "pl_amount": -1130,
+    "exit_price": 134.86,
+    "pl_pct": -1.0,
+    "pl_amount": -2069,
     "reason": "保有中"
   },
   {
